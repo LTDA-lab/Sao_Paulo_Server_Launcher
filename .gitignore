@@ -1,0 +1,6 @@
+Sao_Paulo_Server_Launcher.exe
+servers_cache.json
+__pycache__/
+build/
+dist/
+*.spec
