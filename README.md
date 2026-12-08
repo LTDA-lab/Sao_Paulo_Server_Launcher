@@ -4,6 +4,8 @@ Lightweight server browser and one-click launcher for **Call of Duty: Black Ops 
 
 [Español](#español) | [English](#english) | [Português](#português)
 
+![Sao Paulo Server Launcher](preview.jpg)
+
 ---
 
 ## Español
