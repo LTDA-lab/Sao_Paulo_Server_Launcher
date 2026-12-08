@@ -692,30 +692,34 @@ def abrir_about():
 
     descripciones = {
         "ES": (
-            "Launcher liviano para descubrir y conectarse automáticamente a "
-            "servidores de Plutonium T6 (Multiplayer y Zombies).\n\n"
-            "• Conexión en un clic: Al presionar CONNECT, abre Plutonium o te "
-            "desconecta de la partida actual y ejecuta connect IP:PUERTO solo.\n"
-            "• Estado en tiempo real: Consulta mapa, modo, jugadores y ping UDP.\n"
-            "• Caché local: Guarda los servidores descubiertos para abrir al instante."
+            "Explorador de servidores de Plutonium T6 (Multiplayer y Zombies).\n\n"
+            "• Conexión directa: Presione CONNECT para iniciar el juego y conectarse "
+            "automáticamente al servidor (si ya se encuentra en una partida, se desconectará "
+            "y cambiará de servidor de forma automática).\n"
+            "• Información en tiempo real: Visualice el mapa actual, el modo de juego, "
+            "los jugadores activos y su latencia real.\n"
+            "• Carga inmediata: Almacena la lista de servidores localmente para un inicio rápido."
         ),
         "EN": (
-            "Lightweight launcher to browse and automatically join Plutonium T6 "
-            "servers (Multiplayer & Zombies).\n\n"
-            "• One-click connect: Pressing CONNECT launches Plutonium or disconnects "
-            "from your current match and runs connect IP:PORT automatically.\n"
-            "• Real-time status: Displays live map, mode, players, and UDP ping.\n"
-            "• Local cache: Saves discovered servers for instant startup."
+            "Server browser for Plutonium T6 (Multiplayer & Zombies).\n\n"
+            "• Direct connection: Press CONNECT to launch the game and join the server "
+            "automatically (if you are already in a match, it will disconnect and switch "
+            "servers for you).\n"
+            "• Real-time information: View the current map, game mode, active players, "
+            "and your actual latency.\n"
+            "• Instant loading: Caches the server list locally for a fast startup."
         ),
         "BR": (
-            "Launcher leve para explorar e conectar-se automaticamente aos "
-            "servidores de Plutonium T6 (Multiplayer e Zombies).\n\n"
-            "• Conexão em um clique: Ao clicar em CONNECT, abre o Plutonium ou "
-            "desconecta da partida atual e executa connect IP:PORTA sozinho.\n"
-            "• Status em tempo real: Mostra mapa, modo, jogadores e ping UDP.\n"
-            "• Cache local: Salva os servidores descobertos para abrir na hora."
+            "Navegador de servidores do Plutonium T6 (Multiplayer e Zombies).\n\n"
+            "• Conexão direta: Pressione CONNECT para iniciar o jogo e conectar-se "
+            "automaticamente ao servidor (caso já esteja em uma partida, ele será "
+            "desconectado e transferido para o novo servidor automaticamente).\n"
+            "• Informações em tempo real: Visualize o mapa atual, o modo de jogo, "
+            "os jogadores ativos e a sua latência real.\n"
+            "• Carregamento imediato: Armazena a lista de servidores localmente para uma inicialização rápida."
         )
     }
+
 
     def copiar_correo(lbl):
         try:
