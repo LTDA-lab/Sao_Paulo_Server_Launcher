@@ -8,8 +8,11 @@ Lightweight server browser and one-click launcher for **Call of Duty: Black Ops 
 
 # Preview (.gif)
 
-
 ![GIF](https://i.ibb.co/sJ9xpJg2/GIF-10-12-2026-13-59-54-b.gif)
+
+<img src="https://i.ibb.co/sJ9xpJg2/GIF-10-12-2026-13-59-54-b.gif" width="100%">
+
+https://i.ibb.co/sJ9xpJg2/GIF-10-12-2026-13-59-54-b.gif
 
 ---
 
