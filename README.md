@@ -5,11 +5,6 @@ Lightweight server browser and one-click launcher for **Call of Duty: Black Ops 
 [Español](#español) | [English](#english) | [Português](#português)
 
 
-## Application Preview
-
-![Sao Paulo Server Launcher Preview](assets/application-preview.gif)
-
----
 
 ## Español
 
@@ -37,6 +32,9 @@ Lightweight server browser and one-click launcher for **Call of Duty: Black Ops 
 * **Nota SmartScreen:** Clique em *Mais informações → Executar assim mesmo* caso o Windows exiba aviso.
 
 ---
+## Application Preview
+
+![Sao Paulo Server Launcher Preview](assets/application-preview.gif)
 
 ## Contact
 
