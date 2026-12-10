@@ -6,6 +6,8 @@ Lightweight server browser and one-click launcher for **Call of Duty: Black Ops 
 
 <img width="672" height="572" alt="2026-12-08 21_11_05-Window" src="https://github.com/user-attachments/assets/2144b4e9-333d-46dd-b0c3-0a6ab21927d0" />
 
+# Preview (.gif)
+
 
 ![GIF](https://i.ibb.co/sJ9xpJg2/GIF-10-12-2026-13-59-54-b.gif)
 
