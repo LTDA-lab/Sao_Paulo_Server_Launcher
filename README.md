@@ -4,8 +4,6 @@ Lightweight server browser and one-click launcher for **Call of Duty: Black Ops 
 
 [Español](#español) | [English](#english) | [Português](#português)
 
-<img width="672" height="572" alt="2026-12-08 21_11_05-Window" src="https://github.com/user-attachments/assets/2144b4e9-333d-46dd-b0c3-0a6ab21927d0" />
-
 
 ## Application Preview
 
