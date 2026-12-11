@@ -39,5 +39,5 @@ Lightweight server browser and one-click launcher for **Call of Duty: Black Ops 
 ## Contact
 
 * **Author:** [LTDA-lab](https://github.com)
-* **Email:** `ltda.lab.sa@gmail.com`
+* **Email:** `vedtyo@gmail.com`
 * **Discord:** `ghy54`
